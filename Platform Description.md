@@ -1,5 +1,3 @@
-# Modular Platform based on CdM-8 processor
-
 # Overview
 
 In our project we decided to build a universal platform that can be used for different purposes.
